@@ -6,7 +6,7 @@
 [![Website](https://img.shields.io/badge/Website-mhghost.ir-6366f1?style=flat-square&logo=safari&logoColor=white)](https://mhghost.ir)
 [![GitHub followers](https://img.shields.io/github/followers/MHgh0st?label=Followers&style=flat-square&color=6366f1)](https://github.com/MHgh0st)
 [![Email](https://img.shields.io/badge/Email-mhgh0st.982%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mhgh0st.982@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-hosein-gholami)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/mhgh0st_13)
 
 <p align="center">
